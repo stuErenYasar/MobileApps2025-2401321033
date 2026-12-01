@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#FF191724</color>
+    <color name="card_background">#FF292638</color>
+
+    <color name="text_primary">#FFF5F0FF</color>
+    <color name="text_secondary">#FFB9B3C9</color>
+
+    <color name="color_primary">#FFB7A5FF</color>
+    <color name="color_secondary">#FFFFC98F</color>
+    <color name="color_tertiary">#FF8DDEC2</color>
+
+    <color name="divider_color">#FF454052</color>
+</resources>
